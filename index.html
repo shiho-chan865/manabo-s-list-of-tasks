@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="課題">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>未提出の課題</title><style>
+:root{--bg:#ffffff;--ink:#26303d;--sub:#66707d;--blue:#57adfb;--blue-soft:#dcedfe}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Roboto,"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+  -webkit-text-size-adjust:100%;padding-bottom:env(safe-area-inset-bottom)}
+.appbar{position:sticky;top:0;z-index:5;background:#fff;padding:calc(env(safe-area-inset-top) + 14px) 20px 12px;
+  border-top:6px solid #5b6280;box-shadow:0 2px 6px rgba(0,0,0,.14);color:var(--ink)}
+.appbar h1{margin:0;font-size:22px;font-weight:700;letter-spacing:.02em}
+.appbar .sub{margin-top:2px;font-size:12.5px;color:var(--sub)}
+.chips{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:15px;background:#f1f3f6;color:var(--ink);font-size:13px;font-weight:600}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;}
+.d-red{background:#ff7b6b}.d-yel{background:#ffc044}.d-grn{background:#19c3dc}
+main{padding:16px 14px 40px;max-width:640px;margin:0 auto}
+
+/* 科目：白地に、色文字の科目名＋下線。その下に課題をならべる（枠・タイルなし） */
+.course{margin:0 0 30px}
+.course h2{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0;padding:0 2px 7px;
+  font-size:18px;font-weight:700;line-height:1.35;color:var(--c);border-bottom:2.5px solid var(--c)}
+.badge{flex:none;font-size:13px;font-weight:700;color:var(--c)}
+.item{padding:14px 2px 13px;border-bottom:1px solid #eceff3}
+.item:last-child{border-bottom:none}
+.title{font-size:15.5px;font-weight:600;line-height:1.45;word-break:break-word}
+.meta{margin-top:3px;font-size:12.5px;color:var(--sub)}
+.kind{font-weight:600;margin-right:6px;color:#555}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}
+.when{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:500}
+.when:before{content:"";width:9px;height:9px;border-radius:50%;background:#19c3dc;flex:none}
+.u-red .when:before{background:#ff7b6b}.u-yel .when:before{background:#ffb74d}
+.remain{flex:none;font-size:14px;font-weight:700;color:#0aa7bf}
+.u-red .remain{color:#e8604f}.u-yel .remain{color:#c77d1a}
+.nodl .when:before{display:none}
+.tabs{display:flex;gap:0;margin-top:12px;border:1.5px solid #5b6280;border-radius:8px;overflow:hidden}
+.tabs button{flex:1;border:0;background:#fff;color:#5b6280;font-size:14px;font-weight:600;font-family:inherit;padding:8px 0}
+.tabs button.on{background:#5b6280;color:#fff}
+.view{display:none}.view.on{display:block}
+.flat .item{padding:13px 2px 12px}
+.flat .unknown{margin-top:30px}
+.flat .cn{font-size:13px;font-weight:700;color:var(--c);margin-bottom:2px}
+.alert{margin:0 0 22px;padding:12px 14px;background:#fff1ef;border-left:6px solid #ff5a4d;color:#b4281a;font-size:14px;font-weight:600;line-height:1.55}
+.alert .at{font-weight:400;font-size:12px;color:#8a5a55}
+.warn{margin:0 0 26px;font-size:13.5px;line-height:1.6;color:#b4442f}
+.empty{padding:50px 20px;text-align:center}
+.empty .big{font-size:40px}.empty p{margin:8px 0 0;font-size:15px}
+.foot{text-align:center;color:var(--sub);font-size:12px;padding:6px 0 20px}
+</style></head><body>
+<header class="appbar"><h1>未提出の課題</h1>
+<div class="sub">12/14 01:02 更新・13件</div>
+<div class="chips">
+<span class="chip"><i class="dot d-red"></i>24時間以内 2</span>
+<span class="chip"><i class="dot d-yel"></i>72時間以内 2</span>
+<span class="chip"><i class="dot d-grn"></i>それ以降 9</span></div>
+<div class="tabs"><button data-v="date">締切順</button><button data-v="course">科目別</button></div></header>
+<main><div id="v-date" class="view flat"><div class="item u-red" data-dl="2026-12-14T23:59:00+09:00" style="--c:#2f7fd6"><div class="cn">健康科学</div><div class="title">（要配慮申請）第10回冒頭課題</div><div class="meta"><span class="kind">小テスト</span>第10回</div><div class="row"><span class="when">12/14(月) 23:59まで</span><span class="remain">あと22時間</span></div></div><div class="item u-red" data-dl="2026-12-14T23:59:00+09:00" style="--c:#2f7fd6"><div class="cn">健康科学</div><div class="title">（要配慮申請）第10回確認テスト</div><div class="meta"><span class="kind">小テスト</span>第10回</div><div class="row"><span class="when">12/14(月) 23:59まで</span><span class="remain">あと22時間</span></div></div><div class="item u-yel" data-dl="2026-12-15T17:00:00+09:00" style="--c:#d9489a"><div class="cn">居住計画論</div><div class="title">居住計画に関する提案⑥</div><div class="meta"><span class="kind">レポート</span>第11回</div><div class="row"><span class="when">12/15(火) 17:00まで</span><span class="remain">あと1日15時間</span></div></div><div class="item u-yel" data-dl="2026-12-16T23:59:00+09:00" style="--c:#2f9e5b"><div class="cn">コンピュータプログラミング</div><div class="title">第11回授業 課題</div><div class="meta"><span class="kind">レポート</span>第11回</div><div class="row"><span class="when">12/16(水) 23:59まで</span><span class="remain">あと2日22時間</span></div></div><div class="item u-grn" data-dl="2026-12-17T23:30:00+09:00" style="--c:#e08a00"><div class="cn">経営学概論</div><div class="title">小レポート</div><div class="meta"><span class="kind">小テスト</span>第10回</div><div class="row"><span class="when">12/17(木) 23:30まで</span><span class="remain">あと3日22時間</span></div></div><div class="item u-grn" data-dl="2026-12-18T09:00:00+09:00" style="--c:#7a5bd6"><div class="cn">公共政策論</div><div class="title">小テスト</div><div class="meta"><span class="kind">小テスト</span>第11回</div><div class="row"><span class="when">12/18(金) 09:00まで</span><span class="remain">あと4日7時間</span></div></div><div class="item u-grn" data-dl="2026-12-18T23:55:00+09:00" style="--c:#d9489a"><div class="cn">居住計画論</div><div class="title">コミュニティ・ビジネス</div><div class="meta"><span class="kind">小テスト</span>第11回</div><div class="row"><span class="when">12/18(金) 23:55まで</span><span class="remain">あと4日22時間</span></div></div><div class="item u-grn" data-dl="2026-12-18T23:55:00+09:00" style="--c:#2f7fd6"><div class="cn">居住福祉と住居</div><div class="title">居住費負担問題</div><div class="meta"><span class="kind">小テスト</span>第10回</div><div class="row"><span class="when">12/18(金) 23:55まで</span><span class="remain">あと4日22時間</span></div></div><div class="item u-grn" data-dl="2026-12-19T23:55:00+09:00" style="--c:#2f7fd6"><div class="cn">居住福祉と住居</div><div class="title">中日春秋を読んで</div><div class="meta"><span class="kind">レポート</span>第10回</div><div class="row"><span class="when">12/19(土) 23:55まで</span><span class="remain">あと5日22時間</span></div></div><div class="item u-grn" data-dl="2026-12-20T23:59:00+09:00" style="--c:#d9489a"><div class="cn">国際平和論</div><div class="title">出席確認</div><div class="meta"><span class="kind">小テスト</span>第11回</div><div class="row"><span class="when">12/20(日) 23:59まで</span><span class="remain">あと6日22時間</span></div></div><div class="item u-grn" data-dl="2026-12-20T23:59:00+09:00" style="--c:#d9489a"><div class="cn">国際平和論</div><div class="title">質問と意見の提出先（任意参加）</div><div class="meta"><span class="kind">board</span>第11回</div><div class="row"><span class="when">12/20(日) 23:59まで</span><span class="remain">あと6日22時間</span></div></div><div class="item u-grn" data-dl="2026-12-31T23:59:00+09:00" style="--c:#2f9e5b"><div class="cn">マーケティング論</div><div class="title">マーケティング論題2回レポート課題</div><div class="meta"><span class="kind">レポート</span>第6回</div><div class="row"><span class="when">12/31(木) 23:59まで</span><span class="remain">あと17日22時間</span></div></div><div class="item u-grn" data-dl="2027-01-25T00:00:00+09:00" style="--c:#2f7fd6"><div class="cn">健康科学</div><div class="title">期末課題</div><div class="meta"><span class="kind">小テスト</span></div><div class="row"><span class="when">1/25(月) 00:00まで</span><span class="remain">あと41日22時間</span></div></div><section class="course unknown" style="--c:#6b7280"><h2><span>❓ 締切不明</span><span class="badge">4</span></h2><div class="item nodl"><div class="title">第1回：ガイダンス（授業内レポート）</div><div class="meta"><span class="kind">小テスト</span>健康科学 第1回</div></div><div class="item nodl"><div class="title">小テスト（第5回授業）</div><div class="meta"><span class="kind">小テスト</span>国際平和論 第5回</div></div><div class="item nodl"><div class="title">練習用：小テスト</div><div class="meta"><span class="kind">小テスト</span>コンピュータプログラミング 第1回</div></div><div class="item nodl"><div class="title">練習用：課題提出</div><div class="meta"><span class="kind">レポート</span>コンピュータプログラミング 第1回</div></div></section></div><div id="v-course" class="view"><section class="course" data-live="1" style="--c:#2f7fd6"><h2><span>健康科学</span><span class="badge">3</span></h2><div class="item u-red" data-dl="2026-12-14T23:59:00+09:00"><div class="title">（要配慮申請）第10回冒頭課題</div><div class="meta"><span class="kind">小テスト</span>第10回</div><div class="row"><span class="when">12/14(月) 23:59まで</span><span class="remain">あと22時間</span></div></div><div class="item u-red" data-dl="2026-12-14T23:59:00+09:00"><div class="title">（要配慮申請）第10回確認テスト</div><div class="meta"><span class="kind">小テスト</span>第10回</div><div class="row"><span class="when">12/14(月) 23:59まで</span><span class="remain">あと22時間</span></div></div><div class="item u-grn" data-dl="2027-01-25T00:00:00+09:00"><div class="title">期末課題</div><div class="meta"><span class="kind">小テスト</span></div><div class="row"><span class="when">1/25(月) 00:00まで</span><span class="remain">あと41日22時間</span></div></div></section><section class="course" data-live="1" style="--c:#d9489a"><h2><span>居住計画論</span><span class="badge">2</span></h2><div class="item u-yel" data-dl="2026-12-15T17:00:00+09:00"><div class="title">居住計画に関する提案⑥</div><div class="meta"><span class="kind">レポート</span>第11回</div><div class="row"><span class="when">12/15(火) 17:00まで</span><span class="remain">あと1日15時間</span></div></div><div class="item u-grn" data-dl="2026-12-18T23:55:00+09:00"><div class="title">コミュニティ・ビジネス</div><div class="meta"><span class="kind">小テスト</span>第11回</div><div class="row"><span class="when">12/18(金) 23:55まで</span><span class="remain">あと4日22時間</span></div></div></section><section class="course" data-live="1" style="--c:#2f9e5b"><h2><span>コンピュータプログラミング</span><span class="badge">1</span></h2><div class="item u-yel" data-dl="2026-12-16T23:59:00+09:00"><div class="title">第11回授業 課題</div><div class="meta"><span class="kind">レポート</span>第11回</div><div class="row"><span class="when">12/16(水) 23:59まで</span><span class="remain">あと2日22時間</span></div></div></section><section class="course" data-live="1" style="--c:#e08a00"><h2><span>経営学概論</span><span class="badge">1</span></h2><div class="item u-grn" data-dl="2026-12-17T23:30:00+09:00"><div class="title">小レポート</div><div class="meta"><span class="kind">小テスト</span>第10回</div><div class="row"><span class="when">12/17(木) 23:30まで</span><span class="remain">あと3日22時間</span></div></div></section><section class="course" data-live="1" style="--c:#7a5bd6"><h2><span>公共政策論</span><span class="badge">1</span></h2><div class="item u-grn" data-dl="2026-12-18T09:00:00+09:00"><div class="title">小テスト</div><div class="meta"><span class="kind">小テスト</span>第11回</div><div class="row"><span class="when">12/18(金) 09:00まで</span><span class="remain">あと4日7時間</span></div></div></section><section class="course" data-live="1" style="--c:#2f7fd6"><h2><span>居住福祉と住居</span><span class="badge">2</span></h2><div class="item u-grn" data-dl="2026-12-18T23:55:00+09:00"><div class="title">居住費負担問題</div><div class="meta"><span class="kind">小テスト</span>第10回</div><div class="row"><span class="when">12/18(金) 23:55まで</span><span class="remain">あと4日22時間</span></div></div><div class="item u-grn" data-dl="2026-12-19T23:55:00+09:00"><div class="title">中日春秋を読んで</div><div class="meta"><span class="kind">レポート</span>第10回</div><div class="row"><span class="when">12/19(土) 23:55まで</span><span class="remain">あと5日22時間</span></div></div></section><section class="course" data-live="1" style="--c:#d9489a"><h2><span>国際平和論</span><span class="badge">2</span></h2><div class="item u-grn" data-dl="2026-12-20T23:59:00+09:00"><div class="title">出席確認</div><div class="meta"><span class="kind">小テスト</span>第11回</div><div class="row"><span class="when">12/20(日) 23:59まで</span><span class="remain">あと6日22時間</span></div></div><div class="item u-grn" data-dl="2026-12-20T23:59:00+09:00"><div class="title">質問と意見の提出先（任意参加）</div><div class="meta"><span class="kind">board</span>第11回</div><div class="row"><span class="when">12/20(日) 23:59まで</span><span class="remain">あと6日22時間</span></div></div></section><section class="course" data-live="1" style="--c:#2f9e5b"><h2><span>マーケティング論</span><span class="badge">1</span></h2><div class="item u-grn" data-dl="2026-12-31T23:59:00+09:00"><div class="title">マーケティング論題2回レポート課題</div><div class="meta"><span class="kind">レポート</span>第6回</div><div class="row"><span class="when">12/31(木) 23:59まで</span><span class="remain">あと17日22時間</span></div></div></section><section class="course unknown" style="--c:#6b7280"><h2><span>❓ 締切不明</span><span class="badge">4</span></h2><div class="item nodl"><div class="title">第1回：ガイダンス（授業内レポート）</div><div class="meta"><span class="kind">小テスト</span>健康科学 第1回</div></div><div class="item nodl"><div class="title">小テスト（第5回授業）</div><div class="meta"><span class="kind">小テスト</span>国際平和論 第5回</div></div><div class="item nodl"><div class="title">練習用：小テスト</div><div class="meta"><span class="kind">小テスト</span>コンピュータプログラミング 第1回</div></div><div class="item nodl"><div class="title">練習用：課題提出</div><div class="meta"><span class="kind">レポート</span>コンピュータプログラミング 第1回</div></div></section></div><div class="foot">毎朝6:10に自動更新</div></main>
+<script>
+(function(){
+  var now=new Date();
+  document.querySelectorAll('.item[data-dl]').forEach(function(el){
+    var ms=new Date(el.dataset.dl)-now;
+    if(ms<=0){el.remove();return;}
+    var h=ms/36e5;
+    el.classList.remove('u-red','u-yel','u-grn');
+    el.classList.add(h<24?'u-red':h<72?'u-yel':'u-grn');
+    var d=Math.floor(h/24),hh=Math.floor(h%24);
+    el.querySelector('.remain').textContent=d?('あと'+d+'日'+hh+'時間'):('あと'+hh+'時間');
+  });
+  var tabs=document.querySelectorAll('.tabs button');
+  function show(v){
+    tabs.forEach(function(t){t.classList.toggle('on',t.dataset.v===v);});
+    document.querySelectorAll('.view').forEach(function(e){e.classList.toggle('on',e.id==='v-'+v);});
+    try{localStorage.setItem('manabo_view',v);}catch(e){}
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.v);});});
+  var v0='date';try{v0=localStorage.getItem('manabo_view')||'date';}catch(e){}
+  show(v0==='course'?'course':'date');
+  document.querySelectorAll('.course[data-live]').forEach(function(r){
+    if(!r.querySelector('.item')){r.remove();}
+    else{var b=r.querySelector('.badge');if(b)b.textContent=r.querySelectorAll('.item').length;}
+  });
+})();
+</script></body></html>
